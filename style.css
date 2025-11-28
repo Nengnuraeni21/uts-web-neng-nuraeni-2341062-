@@ -1,0 +1,23 @@
+body {font-family: Arial; background:#f7f7f7; margin:0;}
+.container{width:80%; margin:auto; padding:20px;}
+h2{margin-bottom:15px;}
+
+.menu-card{
+    width:220px;background:rgb(167, 212, 242);padding:15px;margin:10px;
+    display:inline-block;border-radius:10px;text-align:center;
+    box-shadow:0 0 5px rgba(0,0,0,.1);
+}
+.menu-card img{width:180px;border-radius:8px;margin-bottom:10px;}
+.menu-card button{background:#85e5ee;color:white;border:none;padding:10px;
+    width:100%;cursor:pointer;border-radius:8px;font-weight:bold;}
+.menu-card button:hover{background:#85e5ee;}
+
+table{width:100%;background:white;border-collapse:collapse;margin-top:15px;}
+td,th{border:1px solid #ddd;padding:10px;text-align:center;}
+
+.btn{padding:10px 15px;background:#85e5ee;color:white;text-decoration:none;
+    border-radius:6px;font-weight:bold;}
+.btn:hover{background:#85e5ee;}
+.btn-grey{background:#555;}
+.btn-red{background:#c30000;}
+.total-box{background:white;padding:12px;margin-top:15px;border-radius:10px;}
